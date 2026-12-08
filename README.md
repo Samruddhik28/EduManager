@@ -9,12 +9,16 @@ A production-ready Student Management & Academic Analytics web application built
 
 ### 1. Analytics Dashboard
 <!-- PASTE DASHBOARD SCREENSHOT HERE -->
+<img width="1643" height="785" alt="Screenshot 2026-12-08 124108" src="https://github.com/user-attachments/assets/383e7548-937f-4ba6-beb3-40a339d466fe" />
 
 ### 2. Student Directory & CRUD Records
 <!-- PASTE STUDENT RECORDS TABLE SCREENSHOT HERE -->
+<img width="1722" height="828" alt="Screenshot 2026-12-08 124123" src="https://github.com/user-attachments/assets/09c46abf-a214-46a2-ae8d-7cbe84de7dac" />
 
 ### 3. Multi-Criteria Department Filter
 <!-- PASTE DEPARTMENT DROPDOWN SCREENSHOT HERE -->
+<img width="1698" height="885" alt="Screenshot 2026-12-08 124151" src="https://github.com/user-attachments/assets/30426f94-d709-4933-9658-f16286c5093e" />
+
 
 ## Key Features
 - **Live KPI Dashboard:** Real-time metrics for Total Enrolled Students, Active Departments, Average CGPA, and Dean's List Honors (`CGPA >= 8.5`).
